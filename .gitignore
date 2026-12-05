@@ -1,0 +1,15 @@
+# NIGDY nie commituj danych w postaci jawnej
+bank/
+*.csv
+.data/
+legacy/
+
+node_modules/
+.nuxt/
+.output/
+.DS_Store
+__pycache__/
+dist
+
+# prywatna konfiguracja reguł (nazwiska, numery kont)
+scripts/private_rules.py

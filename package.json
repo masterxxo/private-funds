@@ -1,0 +1,25 @@
+{
+  "name": "funds",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt generate",
+    "preview": "npx serve .output/public",
+    "data": "python3 scripts/build_data.py && node scripts/encrypt-data.mjs",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@iconify-json/lucide": "^1.2.164",
+    "@nuxt/ui": "^4.13.1",
+    "@vueuse/core": "^15.1.0",
+    "chart.js": "^4.6.2",
+    "nuxt": "^4.7.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vue-chartjs": "^5.3.7"
+  },
+  "devDependencies": {
+    "@vite-pwa/nuxt": "^2.0.5"
+  }
+}
